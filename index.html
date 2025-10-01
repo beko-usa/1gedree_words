@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英単語学習ゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div id="game-mode-display"></div>
+        <div id="status-area">
+            <span>問題: <span id="question-counter">0</span> / 20</span>
+            <span>タイム: <span id="timer">0.0</span>s</span>
+        </div>
+        <div id="message-area"></div>
+        <div id="word-display">読み込み中...</div>
+        <div id="options-container">
+            <!-- JavaScriptによってボタンが生成されます -->
+        </div>
+        <img id="result-image" alt="クリア画像">
+        <button id="start-button" disabled>読み込み中...</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
